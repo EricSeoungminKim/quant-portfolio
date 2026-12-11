@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T06:20:02+09:00",
+  "generated_at": "2026-12-11T16:15:02+09:00",
   "disclaimer": "모의투자(paper) 기록입니다. 실제 자금이 투입되지 않았습니다.",
   "disclaimer_en": "Paper trading record. No real capital was deployed.",
   "period": {
     "start": "2026-09-01",
-    "end": "2026-12-09",
-    "sessions": 52,
-    "total_fills": 1853,
+    "end": "2026-12-11",
+    "sessions": 53,
+    "total_fills": 1857,
     "scope": "real_seeded",
     "note": "실계좌 이식 이후",
     "note_en": "Since real-account transplant"
@@ -375,6 +375,13 @@
         "cum_pct": -136.5176,
         "day_pct": -3.8014,
         "fills": 2,
+        "phase": "real_seeded"
+      },
+      {
+        "date": "2026-12-11",
+        "cum_pct": -133.8921,
+        "day_pct": 2.6255,
+        "fills": 4,
         "phase": "real_seeded"
       }
     ],
@@ -3309,12 +3316,12 @@
       "name_ko": "변동성 돌파(촉매 갈래)",
       "name_en": "Volatility Breakout (catalyst arm)",
       "total": {
-        "trips": 140,
-        "wins": 41,
-        "win_rate": 0.2929,
-        "ci_low": 0.2238,
-        "ci_high": 0.373,
-        "expectancy_bp": -26.17,
+        "trips": 142,
+        "wins": 42,
+        "win_rate": 0.2958,
+        "ci_low": 0.2269,
+        "ci_high": 0.3754,
+        "expectancy_bp": -24.79,
         "verdict": "유의(음)",
         "sample_warning": false,
         "markets": [
@@ -3322,8 +3329,8 @@
           "US"
         ]
       },
-      "trades_per_day": 2.92,
-      "avg_hold_minutes": 149.7,
+      "trades_per_day": 2.9,
+      "avg_hold_minutes": 148.9,
       "enabled": true,
       "help": {
         "category": "intraday",
@@ -3341,12 +3348,12 @@
       },
       "by_market": {
         "asia": {
-          "trips": 78,
-          "wins": 22,
-          "win_rate": 0.2821,
-          "ci_low": 0.1943,
-          "ci_high": 0.3903,
-          "expectancy_bp": -40.01,
+          "trips": 80,
+          "wins": 23,
+          "win_rate": 0.2875,
+          "ci_low": 0.1999,
+          "ci_high": 0.3946,
+          "expectancy_bp": -37.21,
           "verdict": "유의(음)",
           "sample_warning": false
         },
@@ -3632,6 +3639,12 @@
             "day_net": -173346.22,
             "cum_net": -1455959.82,
             "cum_trips": 78
+          },
+          {
+            "date": "2026-12-11",
+            "day_net": 119726.64,
+            "cum_net": -1336233.19,
+            "cum_trips": 80
           }
         ],
         "us": [
@@ -3749,8 +3762,8 @@
   ],
   "strategies_scope": "lifetime",
   "enabled_count": 1,
-  "strategies_note": "전략 통계는 모의 시대 포함 누적 1111왕복",
-  "strategies_note_en": "Strategy stats are lifetime incl. paper era, 1111 round trips",
+  "strategies_note": "전략 통계는 모의 시대 포함 누적 1113왕복",
+  "strategies_note_en": "Strategy stats are lifetime incl. paper era, 1113 round trips",
   "strategy_curves_note": "전략별 곡선은 종결 왕복 기준 누적 순손익(수수료 차감), 통화별 · 평가손익 미포함",
   "strategy_curves_note_en": "Per-strategy curves are cumulative net P&L (after fees) from closed round trips, by currency — unrealized (mark-to-market) P&L is not included",
   "excluded": {
@@ -3766,7 +3779,7 @@
     "kr_stock_roundtrip_bp": 23.0,
     "kr_etf_roundtrip_bp": 3.0,
     "us_roundtrip_bp": 20.0,
-    "fee_drag_pct_of_gross": 262.11,
+    "fee_drag_pct_of_gross": 276.23,
     "kr_tax_bp": 20.0,
     "note": "KR 개별주 왕복 23bp 중 20bp가 증권거래세+농특세 (US SEC Fee/TAF 등 소액 항목은 미포함)",
     "note_en": "Of the 23bp KR individual-stock round-trip cost, 20bp is securities transaction tax + rural development surtax (small items like US SEC Fee/TAF not included)"
@@ -3775,9 +3788,9 @@
     "epoch": "2026-09-07T00:00:00+09:00",
     "period": {
       "start": "2026-09-07",
-      "end": "2026-12-09",
-      "sessions": 47,
-      "total_fills": 1614,
+      "end": "2026-12-11",
+      "sessions": 48,
+      "total_fills": 1618,
       "scope": "paper_epoch",
       "note": "독립 모의계좌 재시작 이후",
       "note_en": "Since independent paper-account restart"
@@ -3791,7 +3804,7 @@
       "kr_stock_roundtrip_bp": 23.0,
       "kr_etf_roundtrip_bp": 3.0,
       "us_roundtrip_bp": 20.0,
-      "fee_drag_pct_of_gross": 268.44,
+      "fee_drag_pct_of_gross": 283.37,
       "kr_tax_bp": 20.0,
       "note": "KR 개별주 왕복 23bp 중 20bp가 증권거래세+농특세 (US SEC Fee/TAF 등 소액 항목은 미포함)",
       "note_en": "Of the 23bp KR individual-stock round-trip cost, 20bp is securities transaction tax + rural development surtax (small items like US SEC Fee/TAF not included)",
@@ -4116,6 +4129,13 @@
           "cum_pct": -5.5678,
           "day_pct": -0.1576,
           "fills": 2,
+          "phase": "paper_epoch"
+        },
+        {
+          "date": "2026-12-11",
+          "cum_pct": -5.459,
+          "day_pct": 0.1088,
+          "fills": 4,
           "phase": "paper_epoch"
         }
       ],
@@ -4565,6 +4585,12 @@
           "day_krw": -173346.22,
           "cum_krw": -12102198.64,
           "cum_pct": -4.6291
+        },
+        {
+          "date": "2026-12-11",
+          "day_krw": 119726.64,
+          "cum_krw": -11982472.0,
+          "cum_pct": -4.5833
         }
       ],
       "max_drawdown_pct": 4.6291,
@@ -7028,12 +7054,12 @@
           "sizing_en": "current permitted markets: KR; KR capital_fraction 7%; US capital_fraction 5%; fixed books: participation flags, not order weights; per-entry size = strategy capital x 50% (target_weight); stop cap -5%; +10% ceiling if a target exists; forced take-profit is separately configured; KR: blocked from entering prior-day/same-day limit-up (+29.5%) stocks"
         },
         "total": {
-          "trips": 129,
-          "wins": 37,
-          "win_rate": 0.2868,
-          "ci_low": 0.2158,
-          "ci_high": 0.3701,
-          "expectancy_bp": -23.27,
+          "trips": 131,
+          "wins": 38,
+          "win_rate": 0.2901,
+          "ci_low": 0.2192,
+          "ci_high": 0.3729,
+          "expectancy_bp": -21.82,
           "verdict": "유의(음)",
           "sample_warning": false,
           "markets": [
@@ -7043,12 +7069,12 @@
         },
         "by_market": {
           "asia": {
-            "trips": 72,
-            "wins": 22,
-            "win_rate": 0.3056,
-            "ci_low": 0.2113,
-            "ci_high": 0.4195,
-            "expectancy_bp": -35.02,
+            "trips": 74,
+            "wins": 23,
+            "win_rate": 0.3108,
+            "ci_low": 0.2169,
+            "ci_high": 0.4234,
+            "expectancy_bp": -32.13,
             "verdict": "유의(음)",
             "sample_warning": false
           },
@@ -7063,17 +7089,17 @@
             "sample_warning": false
           }
         },
-        "trades_per_day": 2.8,
-        "avg_hold_minutes": 152.8,
+        "trades_per_day": 2.79,
+        "avg_hold_minutes": 151.9,
         "activity": {
           "total": {
-            "trades_per_day": 2.8,
-            "avg_hold_minutes": 152.8
+            "trades_per_day": 2.79,
+            "avg_hold_minutes": 151.9
           },
           "by_market": {
             "asia": {
               "trades_per_day": 1.64,
-              "avg_hold_minutes": 146.9
+              "avg_hold_minutes": 145.5
             },
             "us": {
               "trades_per_day": 3.56,
@@ -7394,6 +7420,13 @@
               "cum_native": -1441561.3,
               "cum_pct": -14.4156,
               "trips": 1
+            },
+            {
+              "date": "2026-12-11",
+              "day_native": 119726.64,
+              "cum_native": -1321834.66,
+              "cum_pct": -13.2183,
+              "trips": 2
             }
           ],
           "us": [
